@@ -1,0 +1,135 @@
+{
+  "114514": {
+    "keys": {
+      "finish_row1_4": false,
+      "finish_row2_0": false,
+      "finish_row1_3": false,
+      "start_row2_3": false,
+      "finish_row2_4": false,
+      "finish_row2_3": false,
+      "start_row1_1": false,
+      "start_row2_6": false,
+      "finish_row1_5": false,
+      "start_row2_1": false,
+      "finish_row1_6": false,
+      "start_row1_0": false,
+      "finish_row1_2": false,
+      "start_row2_0": false,
+      "start_row2_4": false,
+      "finish_row2_2": false,
+      "start_row1_3": false,
+      "start_row1_6": false,
+      "finish_row2_5": false,
+      "finish_row2_6": false,
+      "finish_row1_1": false,
+      "start_row1_5": false,
+      "start_row2_2": false,
+      "finish_row1_0": false,
+      "finish_row2_1": false,
+      "start_row1_2": false,
+      "start_row2_5": false,
+      "start_row1_4": false
+    },
+    "achievements": [
+      {
+        "成就": "现在进行时",
+        "描述": "你已经开始进行第一个事项",
+        "完成情况": false
+      },
+      {
+        "成就": "现在完成时",
+        "描述": "你已经完成第一个事项",
+        "完成情况": false
+      },
+      {
+        "成就": "半壁江山",
+        "描述": "你已经完成了一半事项",
+        "完成情况": false
+      },
+      {
+        "成就": "全部达成",
+        "描述": "你已经完成了所有事项",
+        "完成情况": false
+      },
+      {
+        "成就": "好奇宝宝",
+        "描述": "你点击了校园常见问题",
+        "完成情况": false
+      },
+      {
+        "成就": "优质客户",
+        "描述": "你点击了社团广告",
+        "完成情况": true
+      }
+    ],
+    "checkpoint1": false,
+    "password_hash": "7f02ef673724a099adf3e15c82b74068f48444009f3bbf3725a1cd48845176fe"
+  },
+  "zhangxiaolin": {
+    "keys": {
+      "finish_row2_0": false,
+      "finish_row1_6": false,
+      "finish_row1_3": false,
+      "finish_row1_4": false,
+      "finish_row2_3": false,
+      "start_row1_4": false,
+      "finish_row2_5": false,
+      "start_row1_1": false,
+      "start_row1_0": false,
+      "finish_row2_6": true,
+      "start_row2_2": false,
+      "finish_row1_5": false,
+      "start_row1_6": false,
+      "start_row2_6": true,
+      "start_row2_1": false,
+      "start_row2_3": false,
+      "start_row2_4": false,
+      "start_row2_0": false,
+      "start_row1_5": false,
+      "finish_row2_4": false,
+      "finish_row1_1": false,
+      "finish_row1_2": false,
+      "start_row1_2": false,
+      "finish_row2_2": false,
+      "finish_row1_0": false,
+      "start_row1_3": false,
+      "start_row2_5": false,
+      "finish_row2_1": false
+    },
+    "achievements": [
+      {
+        "成就": "现在进行时",
+        "描述": "你已经开始进行第一个事项",
+        "完成情况": true
+      },
+      {
+        "成就": "现在完成时",
+        "描述": "你已经完成第一个事项",
+        "完成情况": true
+      },
+      {
+        "成就": "半壁江山",
+        "描述": "你已经完成了一半事项",
+        "完成情况": false
+      },
+      {
+        "成就": "全部达成",
+        "描述": "你已经完成了所有事项",
+        "完成情况": false
+      },
+      {
+        "成就": "好奇宝宝",
+        "描述": "你点击了校园常见问题",
+        "完成情况": false
+      },
+      {
+        "成就": "优质客户",
+        "描述": "你点击了社团广告",
+        "完成情况": false
+      }
+    ],
+    "checkpoint1": false,
+    "password_hash": "812129501c4ef3e592556625de6bd1ba25adecfb8e369f91c865e94d60b4def7",
+    "checkpoint2": false
+  }
+}
